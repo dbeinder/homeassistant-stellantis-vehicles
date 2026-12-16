@@ -298,9 +298,9 @@ Kristian
 <sub>*and other heroes*</sub>
 
 **⭐ 1 BEERS**  
+Thomas  
 Harald  
 Someone  
-Harald  
 <sub>*and other heroes*</sub>
 
 ### Want to join the Club?
